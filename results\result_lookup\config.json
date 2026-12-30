@@ -1,0 +1,13 @@
+{
+  "method": "symptom-combo lookup memory + NB hybrid (zero-training)",
+  "beta": 2.0,
+  "eta": 0.3,
+  "n_combos": 4092,
+  "n_train": 27012,
+  "test_hit_rate": 0.8211,
+  "val_f1_3seed": {
+    "2026": 0.24561,
+    "42": 0.23726,
+    "0": 0.24615
+  }
+}

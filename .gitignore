@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.npy
+_arch_raw*/
+result/
+.venv/
+.DS_Store

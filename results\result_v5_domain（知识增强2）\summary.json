@@ -1,0 +1,87 @@
+{
+  "domain_file": "herb_domain.npz",
+  "n_tags": 155,
+  "comparison": [
+    {
+      "spec": "lw",
+      "gamma": 0.0,
+      "tau": 1.0,
+      "val_f1": 0.223130779224033,
+      "distinct": 779,
+      "seconds": 101.9474401473999,
+      "delta_vs_lw": 0.0
+    },
+    {
+      "spec": "flw_g2",
+      "gamma": 2.0,
+      "tau": 1.0,
+      "val_f1": 0.22594946693103024,
+      "distinct": 789,
+      "seconds": 151.0286569595337,
+      "delta_vs_lw": 0.0028186877069972527
+    },
+    {
+      "spec": "flw_g4",
+      "gamma": 4.0,
+      "tau": 1.0,
+      "val_f1": 0.2262683879667336,
+      "distinct": 793,
+      "seconds": 159.70311784744263,
+      "delta_vs_lw": 0.0031376087427006094
+    },
+    {
+      "spec": "lw_t05",
+      "gamma": 0.0,
+      "tau": 0.5,
+      "val_f1": 0.22448505730409135,
+      "distinct": 790,
+      "seconds": 63.77698802947998,
+      "delta_vs_lw": 0.0013542780800583631
+    },
+    {
+      "spec": "lw_t15",
+      "gamma": 0.0,
+      "tau": 1.5,
+      "val_f1": 0.2241982513484393,
+      "distinct": 783,
+      "seconds": 135.06765365600586,
+      "delta_vs_lw": 0.0010674721244063046
+    },
+    {
+      "spec": "lw_t20",
+      "gamma": 0.0,
+      "tau": 2.0,
+      "val_f1": 0.22238499722856048,
+      "distinct": 771,
+      "seconds": 124.33797478675842,
+      "delta_vs_lw": -0.0007457819954725109
+    },
+    {
+      "spec": "flw_g2_t07",
+      "gamma": 2.0,
+      "tau": 0.7,
+      "val_f1": 0.22308799198945536,
+      "distinct": 789,
+      "seconds": 158.64487385749817,
+      "delta_vs_lw": -4.278723457762368e-05
+    },
+    {
+      "spec": "flw_g2_t15",
+      "gamma": 2.0,
+      "tau": 1.5,
+      "val_f1": 0.22526804659652877,
+      "distinct": 793,
+      "seconds": 70.23729491233826,
+      "delta_vs_lw": 0.0021372673724957825
+    }
+  ],
+  "best_spec": "flw_g4",
+  "best_gamma": 4.0,
+  "best_tau": 1.0,
+  "final_seeds": [
+    2026,
+    42,
+    0
+  ],
+  "submission_distinct": 1402
+}

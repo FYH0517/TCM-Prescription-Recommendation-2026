@@ -1,0 +1,25 @@
+{
+  "fusion": "logit_grid",
+  "meta": {
+    "type": "logit_grid",
+    "weights": [
+      0.0,
+      0.5,
+      0.5
+    ]
+  },
+  "configs": [
+    "flw_g4_dom155",
+    "flw_g2_dom155",
+    "lw_nodom"
+  ],
+  "seeds": [
+    2026,
+    42,
+    0
+  ],
+  "epochs": 50,
+  "submission_distinct": 1341,
+  "phase1_ensemble_f1": 0.23312424455792713,
+  "phase1_best_single_f1": 0.2312573042743862
+}

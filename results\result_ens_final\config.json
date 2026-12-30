@@ -1,0 +1,59 @@
+{
+  "method": "6-config x 3-seed single-tower ensemble (listwise focal + soft label)",
+  "model": "SingleTower(390 multi-hot -> hidden x n_layer -> 805)",
+  "configs": [
+    {
+      "name": "h1024_l1_d0.4",
+      "hidden": 1024,
+      "n_layer": 1,
+      "dropout": 0.4
+    },
+    {
+      "name": "h1024_l2_d0.2",
+      "hidden": 1024,
+      "n_layer": 2,
+      "dropout": 0.2
+    },
+    {
+      "name": "h1024_l2_d0.4",
+      "hidden": 1024,
+      "n_layer": 2,
+      "dropout": 0.4
+    },
+    {
+      "name": "h512_l1_d0.0",
+      "hidden": 512,
+      "n_layer": 1,
+      "dropout": 0.0
+    },
+    {
+      "name": "h512_l1_d0.2",
+      "hidden": 512,
+      "n_layer": 1,
+      "dropout": 0.2
+    },
+    {
+      "name": "h512_l1_d0.4",
+      "hidden": 512,
+      "n_layer": 1,
+      "dropout": 0.4
+    }
+  ],
+  "loss": "listwise focal lam=0.3 gamma=2.0 tau=1.5",
+  "beta": 2.0,
+  "epochs": 10,
+  "lr": 0.001,
+  "batch": 256,
+  "alpha": 0.1,
+  "seeds": [
+    2026,
+    42,
+    0
+  ],
+  "n_models": 18,
+  "val_protocol": "id_seg train<24310 val>=24310: single10 0.23837 -> all-6 ens 0.24110 @a=0.10 (alpha crossfit stable)",
+  "val_tail_match": "single10 0.22639 -> all-6 ens 0.22781 @a=0.15",
+  "n_train": 27012,
+  "n_test": 6753,
+  "n_herb": 805
+}
